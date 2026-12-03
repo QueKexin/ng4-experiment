@@ -14,7 +14,7 @@
     "accept_code": 4,
     "text_sha256": "e03ec1716ae80732a183cac289d938a6c0b7748007c23d78de283f50d2b86c4b"
   },
-  "version": "ng4_web_v28",
+  "version": "ng4_web_v29",
   "powers": [
     "Pog",
     "Gom",
@@ -55,7 +55,7 @@
   ],
   "comprehension_intro": "Below are some questions to check your understanding of the Numerons’ language.\n\nUse the number keys to select your answer or answers, then press Right Key to submit.",
   "comprehension_category_notes": "Digits: Fim, Miv\nPowers: Pog, Gom, Jop, Zok, Lod",
-  "magnitude_hint": "Hint:\nPowers: Pog, Gom, Jop, Zok, Lod (ranked from small to large)",
+  "magnitude_hint": "Notes:\nPowers: Pog, Gom, Jop, Zok, Lod (ranked from small to large)",
   "numeron_judgment_hint": "Notes:\nDigits: Fim, Miv (relative order unknown)\nPowers: Pog, Gom, Jop, Zok, Lod (ranked from small to large)",
   "english_judgment_hint": "Hint:\nDigits: six, seven (ranked from small to large)\nPowers: ten, hundred, thousand, million, billion, trillion, quadrillion (ranked from small to large)",
   "comprehension": [
@@ -1338,5 +1338,5 @@
       }
     ]
   },
-  "content_sha256": "781d781d161f152f4d41307c663d9ef7b2b62dfaae53585f8607df1437effa1d"
+  "content_sha256": "d31eaf6b24bac181a609fc72ff70f16b3ce4deac538b9999b3c9057b161d633b"
 }

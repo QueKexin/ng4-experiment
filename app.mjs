@@ -1,4 +1,4 @@
-import {Learning,judgmentSchedule,seededRandom,shuffle,sameSelection,cleanRows,passingRows,payload,csv,validateContent} from './core.mjs?v=ng4_web_v28';
+import {Learning,judgmentSchedule,seededRandom,shuffle,sameSelection,cleanRows,passingRows,payload,csv,validateContent} from './core.mjs?v=ng4_web_v29';
 
 const $=selector=>document.querySelector(selector);
 const content=$('#content'),footer=$('#footer'),notes=$('#notes'),root=$('#experiment');
@@ -168,7 +168,7 @@ async function learn(){
     const trial=learning.current();await wait(spec.config.fixation_seconds*1000,true);
     const response=await timedQuestion(trial);const row=learning.answer(response.response);
     record({...row,...response});
-    await trialFeedback(row.correct,'learning',row.correct?'':spec.magnitude_hint);
+    await trialFeedback(row.correct,'learning',spec.magnitude_hint);
     if(!learning.passed)await wait(spec.config.intertrial_seconds*1000);
   }
   persist();
