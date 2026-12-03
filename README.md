@@ -1,37 +1,27 @@
-# NG4 — Number Language Experiment
+# NG4 Number Language Experiment
 
-A browser-based research experiment on judgments about number expressions in novel languages.
+A browser experiment on learning and judging number expressions in the Numerons’ language.
 
-[Open the experiment](https://quekexin.github.io/ng4-experiment/) · [Researcher preview](https://quekexin.github.io/ng4-experiment/?preview=1)
+[Researcher preview](https://quekexin.github.io/ng4-experiment/?preview=1&v=28)
 
-## Study flow
+## Procedure
 
-Participants review the consent form, read about the Numerons’ number language, complete comprehension checks and magnitude learning, then judge number expressions in the Numerons’ language and a novel language using English number words. Background questions follow the judgment tasks.
+Consent and instructions are followed by four comprehension checks, 60 magnitude comparisons, 120 Numeron number-word judgments, and a background questionnaire.
 
-Responses use **C** and **/**; instructions use the **Right Key** to continue. The English phase contains **32 randomized trials**, including two catch trials. Judgment reaction times are recorded in seconds.
+- Magnitude comparisons: three independently randomized blocks of the same 20 comparisons, with no accuracy gate.
+- Number-word judgments: two independently randomized presentations of 60 expressions, balanced across syntax + packing, no packing, and no syntax conditions.
+- Responses: C for No and / for Yes.
+- Both feedback outcomes remain until a fresh keypress. Numeron judgment feedback includes Notes on digits and powers after every response.
+- The study includes a memory reminder and a final aid-use question. There is no accuracy-contingent bonus or English judgment phase.
 
-## Hosting and response data
+## Timing and data
 
-GitHub Pages hosts the experiment files. Participants should enter through the researcher-provided **Proliferate study link** so that responses can be submitted to Proliferate. Researcher preview runs stay local and do not upload responses.
+Answer RT and feedback viewing duration are recorded separately in seconds. Block, within-block trial, presentation number, per-task accuracy, and questionnaire responses accompany the trial data. Browser focus interruptions during feedback are flagged.
 
-This repository contains experiment code and materials. Participant response data belong in the research data system, outside this public repository.
+The preview runs locally in the browser and does not upload responses. Participant sessions must enter through the configured Proliferate study link; completion is authorized only after a successful server response.
 
-## Files
+## Hosting
 
-| File | Purpose |
-| --- | --- |
-| `index.html` | Experiment entry page |
-| `app.mjs` | Presentation, keyboard responses, and study flow |
-| `core.mjs` | Trial scheduling and response processing |
-| `experiment.json` | Instructions, stimuli, and questionnaire |
-| `style.css` | Visual styling |
-| `proliferate.js` | Proliferate submission integration |
-| `jquery-3.7.1.min.js` | Dependency used by the submission library |
-| `jquery-LICENSE.txt` | jQuery license |
-| `PROVENANCE.md` | Third-party library provenance |
+GitHub Pages serves the main branch from the repository root. The files here are static browser assets; response data and service credentials are not stored in this repository. Third-party script attribution is in PROVENANCE.md and jquery-LICENSE.txt.
 
-## Publishing updates
-
-Upload replacement files to the repository root on `main`. GitHub Pages must publish from **main / (root)**. Keep the filenames exactly as listed above; avoid trailing spaces or line breaks.
-
-The clean response export includes `judgment_accuracy_percent`: each participant’s task accuracy (0–100), calculated separately for Numeron and English judgments. English accuracy includes the two catch trials. Other phases are blank. Incorrect judgments show reference hints without category color coding.
+Current release: ng4_web_v28.

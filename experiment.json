@@ -1,10 +1,10 @@
 {
   "consent_form": {
-    "version": "ng4_consent_v1",
+    "version": "ng4_consent_v4_payment_sentence",
     "title": "Consent form",
     "paragraphs": [
       "I am Kexin Que, a researcher in the Department of Psychology at Northwestern University. You are reading this document because you selected our study from Prolific. You are invited to take part in a research study of the basic psychological processes that people engage in to make sense of and understand the world around them. The purpose of this research study is to understand how people think about the structure of number words. If you agree to participate, you will be asked to play a fun game about finding the correct number words in a novel language.",
-      "Participation in this study will involve no cost to you. Payment will be provided in accordance with Prolific’s payment policies. You will receive a $1 bonus if your performance is above 80%. Payment will be processed through Prolific. The experiment is expected to last no more than 20 minutes. Taking part in this study may help scientists to understand the difficulties involved in learning a domain of mathematics or science. Your participation does not involve any risks other than what you would encounter in daily life. You may leave the study at any time.",
+      "Participation in this study will involve no cost to you. Payment will be provided in accordance with Prolific’s payment policies. The experiment is expected to last no more than 20 minutes. Taking part in this study may help scientists to understand the difficulties involved in learning a domain of mathematics or science. Your participation does not involve any risks other than what you would encounter in daily life. You may leave the study at any time.",
       "Confidentiality: Study records that can identify you will be kept confidential because we will not request any identifiable data. This survey is being hosted by Prolific and involves a secure connection.",
       "The results of the research study may be published, but your name will not be used. If you have any questions about this study you may contact Lance Rips, the person in charge of this research study; you can also contact Kexin Que (see contact information below). If you have questions about your rights as a research subject, you can contact the Northwestern University Institutional Review Board (IRB) Office. You can call them at (312) 503-9338 or send e-mail to irb@northwestern.edu. If you want a copy of this consent for your records, you can print it from the screen. If you would like any documentation related to this research study, please email your request to the Principal Investigator at rips@northwestern.edu.",
       "If you wish to participate, please select the Accept button below to begin the survey. If you do not wish to participate in this study, please close this webpage.",
@@ -12,9 +12,9 @@
     ],
     "accept_label": "Accept",
     "accept_code": 4,
-    "text_sha256": "25087862dd1cc4f3c690632763cf7d86cb35293065767fd4bb6538cbff2b21c5"
+    "text_sha256": "e03ec1716ae80732a183cac289d938a6c0b7748007c23d78de283f50d2b86c4b"
   },
-  "version": "ng4_web_v24_local",
+  "version": "ng4_web_v28",
   "powers": [
     "Pog",
     "Gom",
@@ -56,7 +56,7 @@
   "comprehension_intro": "Below are some questions to check your understanding of the Numerons’ language.\n\nUse the number keys to select your answer or answers, then press Right Key to submit.",
   "comprehension_category_notes": "Digits: Fim, Miv\nPowers: Pog, Gom, Jop, Zok, Lod",
   "magnitude_hint": "Hint:\nPowers: Pog, Gom, Jop, Zok, Lod (ranked from small to large)",
-  "numeron_judgment_hint": "Hint:\nDigits: Fim, Miv (relative order unknown)\nPowers: Pog, Gom, Jop, Zok, Lod (ranked from small to large)",
+  "numeron_judgment_hint": "Notes:\nDigits: Fim, Miv (relative order unknown)\nPowers: Pog, Gom, Jop, Zok, Lod (ranked from small to large)",
   "english_judgment_hint": "Hint:\nDigits: six, seven (ranked from small to large)\nPowers: ten, hundred, thousand, million, billion, trillion, quadrillion (ranked from small to large)",
   "comprehension": [
     {
@@ -115,14 +115,14 @@
       ]
     }
   ],
-  "magnitude_instructions": "As a professional anthropologist, you must demonstrate a good understanding of what is already known about the Numerons’ number language. Starting on the next page, you will see one pair of power words at a time and judge their relative magnitudes. You must answer at least 18 out of 20 comparisons correctly (90% accuracy) to move on to the next task. If you score below 90%, you will repeat the set of 20 comparisons. Please try to memorize the relative magnitudes of the power words without taking notes or using other aids.\n\nOn the next pages, you will see statements such as “Lod > Zok.” Decide whether the first word is greater than the second. Press C for No or / for Yes. Make each judgment as quickly and accurately as you can.\n\nStudy the relative magnitudes of the Numerons’ words—for example, Lod is greater than Zok. When you have memorized the relative magnitudes of the Powers, press Right Key to continue.",
+  "magnitude_instructions": "As a professional anthropologist, you must demonstrate a good understanding of what is already known about the Numerons’ number language. Starting on the next page, you will see one pair of power words at a time, such as “Lod > Zok.” Decide whether the first word is greater than the second. Press C for No or / for Yes. Please make each judgment as quickly and accurately as you can.\n\nWe are interested in how people learn the Numerons’ number language over the course of the experiment. Please rely on your memory rather than taking notes, taking screenshots, or using other aids. It is fine to make mistakes—your responses help us understand the learning process.\n\nUse the notes to study the relative magnitudes of the Numerons’ words—for example, Lod is greater than Zok. When you are confident that you have memorized the relative magnitudes of the Powers, press Right Key to continue.",
   "magnitude_instruction_pages": [
     {
-      "body": "As a professional anthropologist, you must demonstrate a good understanding of what is already known about the Numerons’ number language. Starting on the next page, you will see one pair of power words at a time and judge their relative magnitudes. You must answer at least 18 out of 20 comparisons correctly (90% accuracy) to move on to the next task. If you score below 90%, you will repeat the set of 20 comparisons. Please try to memorize the relative magnitudes of the power words without taking notes or using other aids.\n\nOn the next pages, you will see statements such as “Lod > Zok.” Decide whether the first word is greater than the second. Press C for No or / for Yes. Make each judgment as quickly and accurately as you can.",
+      "body": "As a professional anthropologist, you must demonstrate a good understanding of what is already known about the Numerons’ number language. Starting on the next page, you will see one pair of power words at a time, such as “Lod > Zok.” Decide whether the first word is greater than the second. Press C for No or / for Yes. Please make each judgment as quickly and accurately as you can.\n\nWe are interested in how people learn the Numerons’ number language over the course of the experiment. Please rely on your memory rather than taking notes, taking screenshots, or using other aids. It is fine to make mistakes—your responses help us understand the learning process.",
       "notes": ""
     },
     {
-      "body": "Study the relative magnitudes of the Numerons’ words—for example, Lod is greater than Zok. When you have memorized the relative magnitudes of the Powers, press Right Key to continue.",
+      "body": "Use the notes to study the relative magnitudes of the Numerons’ words—for example, Lod is greater than Zok. When you are confident that you have memorized the relative magnitudes of the Powers, press Right Key to continue.",
       "notes": "Powers: Pog, Gom, Jop, Zok, Lod (ranked from small to large)"
     }
   ],
@@ -1101,480 +1101,29 @@
       "stimulus_set": "five_powers_ten_pairs_jop_v3"
     }
   ],
-  "english_instruction_pages": [
-    {
-      "body": "👍\n\nGood job!",
-      "notes": "",
-      "emphasize": [
-        "Quadrillion is the largest known single-word power in this language."
-      ],
-      "celebration": true,
-      "semantic_colors": false
-    },
-    {
-      "body": "Your new task is to study a novel language that borrows words from English to express numbers.\n\nSo far, you have discovered seven power words in this language, ordered from smallest to largest:\n\nPowers: ten, hundred, thousand, million, billion, trillion, quadrillion (ranked from small to large)\n\nThese words have the same numerical values as in English. Quadrillion is the largest known single-word power in this language. No single-word powers for larger values have been discovered.",
-      "notes": "",
-      "emphasize": [
-        "Quadrillion is the largest known single-word power in this language."
-      ],
-      "celebration": false,
-      "semantic_colors": false
-    },
-    {
-      "body": "In the following pages, you will see expressions constructed from these powers and the digits “six” and “seven”. Based on the information above, judge whether each expression is a real number word in this novel language.\n\nPress / for Yes or C for No. Respond as quickly and accurately as you can.",
-      "notes": "",
-      "emphasize": [
-        "Quadrillion is the largest known single-word power in this language."
-      ],
-      "celebration": false,
-      "semantic_colors": false
-    }
-  ],
-  "english_prompt": "Is the expression below a real number word in this novel language?",
-  "english_power_order": [
-    "ten",
-    "hundred",
-    "thousand",
-    "million",
-    "billion",
-    "trillion",
-    "quadrillion"
-  ],
-  "english_trial_count": 32,
-  "english_judgments": [
-    {
-      "phase": "english_judgment",
-      "trial_id": "E01",
-      "stimulus": "six hundred thousand and seven",
-      "condition": "syntax_packing",
-      "distance": 1,
-      "document_distance": 1,
-      "correct_key": "/",
-      "power_pair": "hundred thousand",
-      "digit_order": "six seven",
-      "table_row": 1,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E02",
-      "stimulus": "six thousand hundred and seven",
-      "condition": "no_packing",
-      "distance": 1,
-      "document_distance": 1,
-      "correct_key": "c",
-      "power_pair": "hundred thousand",
-      "digit_order": "six seven",
-      "table_row": 1,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E03",
-      "stimulus": "hundred thousand six and seven",
-      "condition": "no_syntax",
-      "distance": 1,
-      "document_distance": 1,
-      "correct_key": "c",
-      "power_pair": "hundred thousand",
-      "digit_order": "six seven",
-      "table_row": 1,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E04",
-      "stimulus": "seven hundred thousand and six",
-      "condition": "syntax_packing",
-      "distance": 1,
-      "document_distance": 1,
-      "correct_key": "/",
-      "power_pair": "hundred thousand",
-      "digit_order": "seven six",
-      "table_row": 2,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E05",
-      "stimulus": "seven thousand hundred and six",
-      "condition": "no_packing",
-      "distance": 1,
-      "document_distance": 1,
-      "correct_key": "c",
-      "power_pair": "hundred thousand",
-      "digit_order": "seven six",
-      "table_row": 2,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E06",
-      "stimulus": "hundred thousand seven and six",
-      "condition": "no_syntax",
-      "distance": 1,
-      "document_distance": 1,
-      "correct_key": "c",
-      "power_pair": "hundred thousand",
-      "digit_order": "seven six",
-      "table_row": 2,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E07",
-      "stimulus": "six hundred million and seven",
-      "condition": "syntax_packing",
-      "distance": 2,
-      "document_distance": 2,
-      "correct_key": "/",
-      "power_pair": "hundred million",
-      "digit_order": "six seven",
-      "table_row": 3,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E08",
-      "stimulus": "six million hundred and seven",
-      "condition": "no_packing",
-      "distance": 2,
-      "document_distance": 2,
-      "correct_key": "c",
-      "power_pair": "hundred million",
-      "digit_order": "six seven",
-      "table_row": 3,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E09",
-      "stimulus": "hundred million six and seven",
-      "condition": "no_syntax",
-      "distance": 2,
-      "document_distance": 2,
-      "correct_key": "c",
-      "power_pair": "hundred million",
-      "digit_order": "six seven",
-      "table_row": 3,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E10",
-      "stimulus": "seven hundred million and six",
-      "condition": "syntax_packing",
-      "distance": 2,
-      "document_distance": 2,
-      "correct_key": "/",
-      "power_pair": "hundred million",
-      "digit_order": "seven six",
-      "table_row": 4,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E11",
-      "stimulus": "seven million hundred and six",
-      "condition": "no_packing",
-      "distance": 2,
-      "document_distance": 2,
-      "correct_key": "c",
-      "power_pair": "hundred million",
-      "digit_order": "seven six",
-      "table_row": 4,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E12",
-      "stimulus": "hundred million seven and six",
-      "condition": "no_syntax",
-      "distance": 2,
-      "document_distance": 2,
-      "correct_key": "c",
-      "power_pair": "hundred million",
-      "digit_order": "seven six",
-      "table_row": 4,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E13",
-      "stimulus": "six hundred billion and seven",
-      "condition": "syntax_packing",
-      "distance": 3,
-      "document_distance": 3,
-      "correct_key": "/",
-      "power_pair": "hundred billion",
-      "digit_order": "six seven",
-      "table_row": 5,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E14",
-      "stimulus": "six billion hundred and seven",
-      "condition": "no_packing",
-      "distance": 3,
-      "document_distance": 3,
-      "correct_key": "c",
-      "power_pair": "hundred billion",
-      "digit_order": "six seven",
-      "table_row": 5,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E15",
-      "stimulus": "hundred billion six and seven",
-      "condition": "no_syntax",
-      "distance": 3,
-      "document_distance": 3,
-      "correct_key": "c",
-      "power_pair": "hundred billion",
-      "digit_order": "six seven",
-      "table_row": 5,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E16",
-      "stimulus": "seven hundred billion and six",
-      "condition": "syntax_packing",
-      "distance": 3,
-      "document_distance": 3,
-      "correct_key": "/",
-      "power_pair": "hundred billion",
-      "digit_order": "seven six",
-      "table_row": 6,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E17",
-      "stimulus": "seven billion hundred and six",
-      "condition": "no_packing",
-      "distance": 3,
-      "document_distance": 3,
-      "correct_key": "c",
-      "power_pair": "hundred billion",
-      "digit_order": "seven six",
-      "table_row": 6,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E18",
-      "stimulus": "hundred billion seven and six",
-      "condition": "no_syntax",
-      "distance": 3,
-      "document_distance": 3,
-      "correct_key": "c",
-      "power_pair": "hundred billion",
-      "digit_order": "seven six",
-      "table_row": 6,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E19",
-      "stimulus": "six hundred trillion and seven",
-      "condition": "syntax_packing",
-      "distance": 4,
-      "document_distance": 4,
-      "correct_key": "/",
-      "power_pair": "hundred trillion",
-      "digit_order": "six seven",
-      "table_row": 7,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E20",
-      "stimulus": "six trillion hundred and seven",
-      "condition": "no_packing",
-      "distance": 4,
-      "document_distance": 4,
-      "correct_key": "c",
-      "power_pair": "hundred trillion",
-      "digit_order": "six seven",
-      "table_row": 7,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E21",
-      "stimulus": "hundred trillion six and seven",
-      "condition": "no_syntax",
-      "distance": 4,
-      "document_distance": 4,
-      "correct_key": "c",
-      "power_pair": "hundred trillion",
-      "digit_order": "six seven",
-      "table_row": 7,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E22",
-      "stimulus": "seven hundred trillion and six",
-      "condition": "syntax_packing",
-      "distance": 4,
-      "document_distance": 4,
-      "correct_key": "/",
-      "power_pair": "hundred trillion",
-      "digit_order": "seven six",
-      "table_row": 8,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E23",
-      "stimulus": "seven trillion hundred and six",
-      "condition": "no_packing",
-      "distance": 4,
-      "document_distance": 4,
-      "correct_key": "c",
-      "power_pair": "hundred trillion",
-      "digit_order": "seven six",
-      "table_row": 8,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E24",
-      "stimulus": "hundred trillion seven and six",
-      "condition": "no_syntax",
-      "distance": 4,
-      "document_distance": 4,
-      "correct_key": "c",
-      "power_pair": "hundred trillion",
-      "digit_order": "seven six",
-      "table_row": 8,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E25",
-      "stimulus": "six hundred quadrillion and seven",
-      "condition": "syntax_packing",
-      "distance": 5,
-      "document_distance": 5,
-      "correct_key": "/",
-      "power_pair": "hundred quadrillion",
-      "digit_order": "six seven",
-      "table_row": 9,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E26",
-      "stimulus": "six quadrillion hundred and seven",
-      "condition": "no_packing",
-      "distance": 5,
-      "document_distance": 5,
-      "correct_key": "c",
-      "power_pair": "hundred quadrillion",
-      "digit_order": "six seven",
-      "table_row": 9,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E27",
-      "stimulus": "hundred quadrillion six and seven",
-      "condition": "no_syntax",
-      "distance": 5,
-      "document_distance": 5,
-      "correct_key": "c",
-      "power_pair": "hundred quadrillion",
-      "digit_order": "six seven",
-      "table_row": 9,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E28",
-      "stimulus": "seven hundred quadrillion and six",
-      "condition": "syntax_packing",
-      "distance": 5,
-      "document_distance": 5,
-      "correct_key": "/",
-      "power_pair": "hundred quadrillion",
-      "digit_order": "seven six",
-      "table_row": 10,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E29",
-      "stimulus": "seven quadrillion hundred and six",
-      "condition": "no_packing",
-      "distance": 5,
-      "document_distance": 5,
-      "correct_key": "c",
-      "power_pair": "hundred quadrillion",
-      "digit_order": "seven six",
-      "table_row": 10,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E30",
-      "stimulus": "hundred quadrillion seven and six",
-      "condition": "no_syntax",
-      "distance": 5,
-      "document_distance": 5,
-      "correct_key": "c",
-      "power_pair": "hundred quadrillion",
-      "digit_order": "seven six",
-      "table_row": 10,
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E31",
-      "stimulus": "six hundred ten and seven",
-      "condition": "catch",
-      "distance": 1,
-      "document_distance": 1,
-      "correct_key": "c",
-      "power_pair": "ten hundred",
-      "digit_order": "six seven",
-      "table_row": "",
-      "stimulus_set": "english_inline_keys_32_v4"
-    },
-    {
-      "phase": "english_judgment",
-      "trial_id": "E32",
-      "stimulus": "seven hundred ten and six",
-      "condition": "catch",
-      "distance": 1,
-      "document_distance": 1,
-      "correct_key": "c",
-      "power_pair": "ten hundred",
-      "digit_order": "seven six",
-      "table_row": "",
-      "stimulus_set": "english_inline_keys_32_v4"
-    }
-  ],
+  "judgment_trial_count": 120,
+  "english_instruction_pages": [],
+  "english_trial_count": 0,
+  "english_judgments": [],
   "config": {
     "fixation_seconds": 0.5,
     "intertrial_seconds": 0.25,
     "fullscreen": true,
     "show_bonus_statement": false,
-    "bonus_threshold": 0.8,
-    "description": "Bonus wording is disabled. This program does not issue payments.",
-    "learning_pass_rule": "complete_block_accuracy",
+    "description": "Fixed 60 magnitude comparisons and 120 Numeron judgments. No accuracy bonus.",
+    "learning_pass_rule": "fixed_three_blocks",
     "learning_block_size": 20,
-    "learning_min_accuracy": 0.9,
-    "feedback_advance": "correct_auto_incorrect_key_after_countdown",
-    "correct_feedback_seconds": 3,
-    "incorrect_feedback_seconds": 3
+    "learning_min_accuracy": null,
+    "feedback_advance": "self_paced_any_key",
+    "correct_feedback_seconds": 0,
+    "incorrect_feedback_seconds": 0,
+    "learning_blocks": 3,
+    "judgment_blocks": 2,
+    "english_enabled": false,
+    "bonus_enabled": false
   },
   "demographics": {
-    "questionnaire_version": "nine_questions_v3_required",
+    "questionnaire_version": "ten_questions_v4_aid_use",
     "intro": "Thank you for participating in this experiment. We have a few final questions about your background.",
     "questions": [
       {
@@ -1754,9 +1303,31 @@
         "required": true
       },
       {
+        "id": "aid_use",
+        "type": "choice",
+        "prompt": "During the experiment, did you use notes, screenshots, or any other aids to help remember the Numerons’ words or their ordering?",
+        "options": [
+          [
+            1,
+            "No"
+          ],
+          [
+            2,
+            "Yes"
+          ],
+          [
+            3,
+            "Prefer not to answer"
+          ]
+        ],
+        "other_code": 2,
+        "other_required_message": "Please describe what you used.",
+        "required": true
+      },
+      {
         "id": "strategy",
         "type": "longtext",
-        "prompt": "Please describe the strategies you used to decide whether the number expressions were real number words in the novel languages",
+        "prompt": "Please describe the strategies you used to decide whether the number expressions were real number words in the Numerons’ language.",
         "required": true
       },
       {
@@ -1767,5 +1338,5 @@
       }
     ]
   },
-  "content_sha256": "7aaf2518a06054f3d4772ed5e004ac5b8e08a1ea8589bf746b83edc5fb78784e"
+  "content_sha256": "781d781d161f152f4d41307c663d9ef7b2b62dfaae53585f8607df1437effa1d"
 }

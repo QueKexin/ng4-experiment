@@ -1,4 +1,4 @@
-import {Learning,seededRandom,shuffle,sameSelection,cleanRows,passingRows,payload,csv,validateContent} from './core.mjs?v=ng4_web_v24_local';
+import {Learning,judgmentSchedule,seededRandom,shuffle,sameSelection,cleanRows,passingRows,payload,csv,validateContent} from './core.mjs?v=ng4_web_v28';
 
 const $=selector=>document.querySelector(selector);
 const content=$('#content'),footer=$('#footer'),notes=$('#notes'),root=$('#experiment');
@@ -99,7 +99,7 @@ async function comprehension(){
 }
 function persist(){
   try{sessionStorage.setItem('ng4-active-session',JSON.stringify({meta,rows,answers,
-    learning:learning?{block:learning.block,attempts:learning.attempts,failed:learning.failed,errors:learning.errors,requiredCorrect:learning.requiredCorrect,minAccuracy:learning.minAccuracy,passed:learning.passed}:null}));}
+    learning:learning?{block:learning.block,attempts:learning.attempts,failed:learning.failed,errors:learning.errors,requiredCorrect:learning.requiredCorrect,minAccuracy:learning.minAccuracy,passed:learning.passed,fixedBlocks:learning.fixedBlocks}:null}));}
   catch(error){console.warn('Session backup unavailable:',error.name);}
 }
 function record(row){rows.push(row);persist();}
@@ -130,26 +130,40 @@ function timedQuestion(trial){
 }
 async function trialFeedback(correct,phase,notesText=''){
   activeKeys=null;
+  const row=rows.at(-1);
+  if(!row||row.phase!==phase)throw new Error('Feedback must follow its response row.');
   const slot=$('.feedback-slot');
   document.querySelectorAll('#content input,#footer button').forEach(el=>el.disabled=true);
   slot.innerHTML='<div class="feedback-box '+(correct?'feedback-correct':'feedback-incorrect')+'"><p class="feedback-label">'+(correct?'Correct':'Incorrect')+'</p>'+
-    (notesText?'<div class="feedback-notes">'+rich(notesText).replaceAll('\n','<br>')+'</div>':'')+'<span class="feedback-countdown"></span></div>';
-  const seconds=correct?spec.config.correct_feedback_seconds:spec.config.incorrect_feedback_seconds;
+    (notesText?'<div class="feedback-notes">'+rich(notesText).replaceAll('\n','<br>')+'</div>':'')+'<span class="feedback-countdown">Press any key to continue</span></div>';
   root.dataset.stage='feedback';root.dataset.feedback=correct?'correct':'incorrect';root.dataset.feedbackPhase=phase;
-  root.dataset.feedbackStartedAt=String(performance.now());
-  const countdown=$('.feedback-countdown');
-  const deadline=performance.now()+seconds*1000;
-  const updateCountdown=()=>{const label=(correct?'Disappears in (':'Continue in (')+Math.max(1,Math.ceil((deadline-performance.now())/1000))+')';if(countdown.textContent!==label)countdown.textContent=label;};
-  updateCountdown();const countdownTimer=setInterval(updateCountdown,50);
-  try{await sleep(seconds*1000);}finally{clearInterval(countdownTimer);}
-  if(!correct){
-    countdown.textContent='Press any key to continue';root.dataset.feedbackReady='true';
-    await new Promise(resolve=>{activeKeys=()=>{activeKeys=null;resolve();return true;};});
+  let focusLosses=0,hidden=document.hidden;
+  const blur=()=>{focusLosses++;};
+  const visibility=()=>{if(document.hidden)hidden=true;};
+  window.addEventListener('blur',blur);document.addEventListener('visibilitychange',visibility);
+  try{
+    const result=await new Promise(resolve=>requestAnimationFrame(()=>{
+      const onset=performance.now();
+      root.dataset.feedbackStartedAt=String(onset);root.dataset.feedbackReady='true';
+      activeKeys=(event,key)=>{
+        const now=performance.now(),stamp=event.timeStamp;
+        const end=stamp>=onset&&stamp<=now+2?stamp:now;
+        activeKeys=null;
+        resolve({feedback_view_seconds:(end-onset)/1000,feedback_key:key,
+          feedback_focus_losses:focusLosses,feedback_hidden:hidden,
+          feedback_time_valid:focusLosses===0&&!hidden});
+        return true;
+      };
+    }));
+    Object.assign(row,result);persist();
+  }finally{
+    window.removeEventListener('blur',blur);document.removeEventListener('visibilitychange',visibility);
+    delete root.dataset.feedback;delete root.dataset.feedbackPhase;delete root.dataset.feedbackReady;
   }
-  delete root.dataset.feedback;delete root.dataset.feedbackPhase;delete root.dataset.feedbackReady;
 }
+
 async function learn(){
-  learning=new Learning(spec.comparisons,seededRandom(meta.seed^0x4E4734),spec.config.learning_min_accuracy);
+  learning=new Learning(spec.comparisons,seededRandom(meta.seed^0x4E4734),spec.config);
   while(!learning.passed){
     const trial=learning.current();await wait(spec.config.fixation_seconds*1000,true);
     const response=await timedQuestion(trial);const row=learning.answer(response.response);
@@ -159,17 +173,18 @@ async function learn(){
   }
   persist();
 }
-async function judgments(english=false){
-  const order=shuffle(english?spec.english_judgments:spec.judgments,seededRandom(meta.seed^(english?0x454E47:0x6A756467)));
+async function judgments(){
+  const order=judgmentSchedule(spec.judgments,seededRandom(meta.seed^0x6A756467));
   for(let i=0;i<order.length;i++){
     const trial=order[i];await wait(spec.config.fixation_seconds*1000,true);
     const response=await timedQuestion(trial);
     const correct=Number(response.response===trial.correct_key);
     record({...trial,...response,presentation_order:i+1,correct});
-    await trialFeedback(correct,trial.phase,correct?'':english?spec.english_judgment_hint:spec.numeron_judgment_hint);
+    await trialFeedback(correct,trial.phase,spec.numeron_judgment_hint);
     if(i<order.length-1)await wait(spec.config.intertrial_seconds*1000);
   }
 }
+
 function fieldFor(q){
   if(q.type==='choice')return '<div class="choices">'+q.options.map(([code,label])=>
     '<label class="choice"><input type="radio" name="demographic" value="'+code+'">'+esc(label)+'</label>').join('')+
@@ -199,7 +214,7 @@ async function demographics(){
           const selected=q.type==='choice'?document.querySelector('input[name="demographic"]:checked'):$('#answer');
           if(!selected||!selected.value){$('#validation').textContent='Please choose an answer.';return;}
           code=Number(selected.value);value=q.options.find(([k])=>k===code)[1];
-          if(code===q.other_code){other=$('#other').value.trim();if(!other){$('#validation').textContent='Please specify your language.';return;}}
+          if(code===q.other_code){other=$('#other').value.trim();if(!other){$('#validation').textContent=q.other_required_message||'Please specify your language.';return;}}
         }else{
           value=$('#answer').value.trim();
           if(required&&!value){$('#validation').textContent='Please answer this question before continuing.';return;}
@@ -219,12 +234,12 @@ function download(name,data,type='application/json'){
 function finalPayload(){return payload(rows,meta,answers,learning);}
 function recoveryButtons(){
   return '<div class="download-actions"><button id="download-backup" type="button">Save response backup</button>'+
-    (PREVIEW?'<button id="download-results" type="button">Download results.csv</button><button id="download-passed" type="button">Download magnitude_passed.csv</button>':'')+'</div>';
+    (PREVIEW?'<button id="download-results" type="button">Download results.csv</button><button id="download-passed" type="button">Download magnitude_correct.csv</button>':'')+'</div>';
 }
 function bindDownloads(){
   $('#download-backup').onclick=()=>download(meta.session+'.json',JSON.stringify(finalPayload(),null,2));
   if(PREVIEW){$('#download-results').onclick=()=>download('results.csv',csv(cleanRows(rows,meta,answers)),'text/csv;charset=utf-8');
-    $('#download-passed').onclick=()=>download('magnitude_passed.csv',csv(cleanRows(passingRows(rows,learning),meta,answers)),'text/csv;charset=utf-8');}
+    $('#download-passed').onclick=()=>download('magnitude_correct.csv',csv(cleanRows(rows.filter(r=>r.phase==='learning'&&r.correct===1),meta,answers)),'text/csv;charset=utf-8');}
 }
 function showUploadError(message){
   uploading=false;draw('<p>'+esc(message)+'</p><p>Your responses are still available in this tab. Please try again. If the problem continues, save the backup and contact the researcher through Prolific.</p>'+
@@ -262,7 +277,7 @@ async function run(){
   await pages([...spec.instruction_pages,{body:spec.comprehension_intro}]);
   await comprehension();
   await pages(spec.magnitude_instruction_pages);
-  await learn();await pages(spec.task_pages);await judgments();await pages(spec.english_instruction_pages);await judgments(true);await demographics();await finish();
+  await learn();await pages(spec.task_pages);await judgments();await demographics();await finish();
 }
 function showRecoveredBackup(backup){
   let saved;try{saved=JSON.parse(backup);}catch{saved=null;}
