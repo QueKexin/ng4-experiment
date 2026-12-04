@@ -1,10 +1,10 @@
 {
   "consent_form": {
-    "version": "ng4_consent_v4_payment_sentence",
+    "version": "ng4_consent_v5_25_minutes",
     "title": "Consent form",
     "paragraphs": [
       "I am Kexin Que, a researcher in the Department of Psychology at Northwestern University. You are reading this document because you selected our study from Prolific. You are invited to take part in a research study of the basic psychological processes that people engage in to make sense of and understand the world around them. The purpose of this research study is to understand how people think about the structure of number words. If you agree to participate, you will be asked to play a fun game about finding the correct number words in a novel language.",
-      "Participation in this study will involve no cost to you. Payment will be provided in accordance with Prolific’s payment policies. The experiment is expected to last no more than 20 minutes. Taking part in this study may help scientists to understand the difficulties involved in learning a domain of mathematics or science. Your participation does not involve any risks other than what you would encounter in daily life. You may leave the study at any time.",
+      "Participation in this study will involve no cost to you. Payment will be provided in accordance with Prolific’s payment policies. The experiment is expected to take approximately 25 minutes. Taking part in this study may help scientists to understand the difficulties involved in learning a domain of mathematics or science. Your participation does not involve any risks other than what you would encounter in daily life. You may leave the study at any time.",
       "Confidentiality: Study records that can identify you will be kept confidential because we will not request any identifiable data. This survey is being hosted by Prolific and involves a secure connection.",
       "The results of the research study may be published, but your name will not be used. If you have any questions about this study you may contact Lance Rips, the person in charge of this research study; you can also contact Kexin Que (see contact information below). If you have questions about your rights as a research subject, you can contact the Northwestern University Institutional Review Board (IRB) Office. You can call them at (312) 503-9338 or send e-mail to irb@northwestern.edu. If you want a copy of this consent for your records, you can print it from the screen. If you would like any documentation related to this research study, please email your request to the Principal Investigator at rips@northwestern.edu.",
       "If you wish to participate, please select the Accept button below to begin the survey. If you do not wish to participate in this study, please close this webpage.",
@@ -12,9 +12,9 @@
     ],
     "accept_label": "Accept",
     "accept_code": 4,
-    "text_sha256": "e03ec1716ae80732a183cac289d938a6c0b7748007c23d78de283f50d2b86c4b"
+    "text_sha256": "3b03930147ab1ba912620d549880f4d5729c72f830eb26495164b39f8c3d1f82"
   },
-  "version": "ng4_web_v29",
+  "version": "ng4_web_v30",
   "powers": [
     "Pog",
     "Gom",
@@ -1338,5 +1338,5 @@
       }
     ]
   },
-  "content_sha256": "d31eaf6b24bac181a609fc72ff70f16b3ce4deac538b9999b3c9057b161d633b"
+  "content_sha256": "d4f8d09dfd7bb9f7b32f2075776700085c5a85cae52fed725867931000e69159"
 }
