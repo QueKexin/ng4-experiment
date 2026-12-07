@@ -1,0 +1,1088 @@
+{
+  "consent_form": {
+    "version": "ng4_consent_v5_25_minutes",
+    "title": "Consent form",
+    "paragraphs": [
+      "I am Kexin Que, a researcher in the Department of Psychology at Northwestern University. You are reading this document because you selected our study from Prolific. You are invited to take part in a research study of the basic psychological processes that people engage in to make sense of and understand the world around them. The purpose of this research study is to understand how people think about the structure of number words. If you agree to participate, you will be asked to play a fun game about finding the correct number words in a novel language.",
+      "Participation in this study will involve no cost to you. Payment will be provided in accordance with Prolific’s payment policies. The experiment is expected to take approximately 25 minutes. Taking part in this study may help scientists to understand the difficulties involved in learning a domain of mathematics or science. Your participation does not involve any risks other than what you would encounter in daily life. You may leave the study at any time.",
+      "Confidentiality: Study records that can identify you will be kept confidential because we will not request any identifiable data. This survey is being hosted by Prolific and involves a secure connection.",
+      "The results of the research study may be published, but your name will not be used. If you have any questions about this study you may contact Lance Rips, the person in charge of this research study; you can also contact Kexin Que (see contact information below). If you have questions about your rights as a research subject, you can contact the Northwestern University Institutional Review Board (IRB) Office. You can call them at (312) 503-9338 or send e-mail to irb@northwestern.edu. If you want a copy of this consent for your records, you can print it from the screen. If you would like any documentation related to this research study, please email your request to the Principal Investigator at rips@northwestern.edu.",
+      "If you wish to participate, please select the Accept button below to begin the survey. If you do not wish to participate in this study, please close this webpage.",
+      "Sincerely,\nLance Rips\nPrincipal Investigator: rips@northwestern.edu\nNorthwestern University, Department of Psychology\n2029 Sheridan Road\nEvanston, IL 60208\n\nKexin Que\nResearch Coordinator: kexinque2028@u.northwestern.edu"
+    ],
+    "accept_label": "Accept",
+    "accept_code": 4,
+    "text_sha256": "3b03930147ab1ba912620d549880f4d5729c72f830eb26495164b39f8c3d1f82"
+  },
+  "version": "ng4_web_v32_two_conditions",
+  "powers": [
+    "Pog",
+    "Gom",
+    "Jop",
+    "Zok",
+    "Lod"
+  ],
+  "power_order": "Powers: Pog, Gom, Jop, Zok, Lod (from smallest to largest)",
+  "instruction_pages": [
+    {
+      "body": "In this experiment, we’d like you to imagine that you are an anthropologist studying alien languages. You have been assigned to study a population called the Numerons. Your job is to figure out how their number language works.\n\nOver the next few pages, you will learn what researchers have already discovered about the Numerons’ number language. Please study this information carefully.",
+      "notes": ""
+    },
+    {
+      "body": "There are two kinds of basic number words in the Numerons’ language: Digits and Powers.",
+      "notes": ""
+    },
+    {
+      "body": "Digits are words for small numbers. They represent any numeral word up to the value of the base number. In English, they could be any of the numbers below ten (one, two,…, nine). However, the base of the Numerons’ number language is unknown and may not conform to your own number base.\n\nSo far, we have only discovered two Digits: “Fim” and “Miv”. It is unknown whether Fim is greater than Miv or vice versa. They are just two of possibly many more Digits.",
+      "notes": "Digits: Fim, Miv (relative order unknown)"
+    },
+    {
+      "body": "Powers are words for certain large numbers, similar to “hundred,” “thousand,” and “million” in English.\n\nSo far, we have discovered five Powers, Pog, Gom, Jop, Zok, and Lod. Although we do not know their exact numerical values, we know how they compare in size.\n\nPog is smaller than Gom, Gom is smaller than Jop, Jop is smaller than Zok, and Zok is smaller than Lod.\n\nThere may be many other Powers that we have yet to discover.",
+      "notes": "Powers: Pog, Gom, Jop, Zok, Lod (from smallest to largest)"
+    },
+    {
+      "body": "2. Number words in the Numeron language refer to positive whole numbers.",
+      "notes": ""
+    },
+    {
+      "body": "3. The Numerons’ number words are made by using a set of one-word number words and combining them to produce more complex numbers.",
+      "notes": ""
+    },
+    {
+      "body": "4. The number words are words used in the Numerons’ natural language (like “four” or “seventy-two” in English). They are NOT number symbols, such as the Arabic or Roman numerals (such as “4,” “IV,” “72,” or “LXXII”).",
+      "notes": ""
+    }
+  ],
+  "comprehension_intro": "Below are some questions to check your understanding of the Numerons’ language.\n\nUse the number keys to select your answer or answers, then press Right Key to submit.",
+  "comprehension_category_notes": "Digits: Fim, Miv\nPowers: Pog, Gom, Jop, Zok, Lod",
+  "magnitude_hint": "Notes:\nPowers: Pog, Gom, Jop, Zok, Lod (from smallest to largest)",
+  "numeron_judgment_hint": "Notes:\nDigits: Fim, Miv (relative order unknown)\nPowers: Pog, Gom, Jop, Zok, Lod (from smallest to largest)",
+  "english_judgment_hint": "Hint:\nDigits: six, seven (from smallest to largest)\nPowers: ten, hundred, thousand, million, billion, trillion, quadrillion (from smallest to largest)",
+  "comprehension": [
+    {
+      "prompt": "Which kind of number word is similar to “one,” “two,” and “three” in English?",
+      "options": [
+        "Digits",
+        "Powers"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "prompt": "Which kind of number word is similar to “hundred,” “thousand,” and “million” in English?",
+      "options": [
+        "Digits",
+        "Powers"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "prompt": "Select all the words that are Digits.",
+      "options": [
+        "Fim",
+        "Pog",
+        "Gom",
+        "Miv",
+        "Jop",
+        "Zok",
+        "Lod"
+      ],
+      "correct": [
+        0,
+        3
+      ]
+    },
+    {
+      "prompt": "Select all the words that are Powers.",
+      "options": [
+        "Fim",
+        "Pog",
+        "Gom",
+        "Miv",
+        "Jop",
+        "Zok",
+        "Lod"
+      ],
+      "correct": [
+        1,
+        2,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "magnitude_instructions": "As a professional anthropologist, you must demonstrate a good understanding of what is already known about the Numerons’ number language.\n\nStarting on the next page, you will see one pair of power words at a time, such as:\n\nLod > Zok\n\nYour task is to decide whether the first word represents a larger number than the second.\n\nPress C for No.\n\nPress / for Yes.\n\nPlease respond as quickly and accurately as possible.\n\nWe are interested in how people learn the Numerons’ number language over the course of the experiment. Please rely on your own memory throughout the experiment. Do not take notes, take screenshots, or use any other external aids.\n\nIt's okay to make mistakes! Your responses will help us understand the learning process.\n\n---\n\nBefore you begin, take some time to memorize the relative magnitudes of the five Powers.",
+  "magnitude_instruction_pages": [
+    {
+      "body": "As a professional anthropologist, you must demonstrate a good understanding of what is already known about the Numerons’ number language.\n\nStarting on the next page, you will see one pair of power words at a time, such as:\n\nLod > Zok\n\nYour task is to decide whether the first word represents a larger number than the second.\n\nPress C for No.\n\nPress / for Yes.\n\nPlease respond as quickly and accurately as possible.\n\nWe are interested in how people learn the Numerons’ number language over the course of the experiment. Please rely on your own memory throughout the experiment. Do not take notes, take screenshots, or use any other external aids.\n\nIt's okay to make mistakes! Your responses will help us understand the learning process.",
+      "notes": ""
+    },
+    {
+      "body": "Before you begin, take some time to memorize the relative magnitudes of the five Powers.",
+      "notes": "Powers: Pog, Gom, Jop, Zok, Lod (from smallest to largest)",
+      "after_notes": "When you are ready, press the right arrow key to begin."
+    }
+  ],
+  "task_pages": [
+    {
+      "body": "Starting on the next page, you will see one number expression at a time. Your job is to decide whether it is a real number word in the Numerons’ language. In your own native language, for example, not all combinations of number words when placed together form another number word. If X is a number word and Y is a number word, the combinations XX, YY, XY, and YX may or may not be number words. Only certain combinations are real number words.",
+      "notes": ""
+    },
+    {
+      "body": "Please remember to study them carefully and then decide if they are a real number word. \n\nPress / for Yes or C for No. Respond as quickly as you can while trying to be correct.\n\nThe first trial starts in the next page.",
+      "notes": ""
+    }
+  ],
+  "judgment_prompt": "Is the number expression below a real number word in the Numerons’ language?",
+  "comparisons": [
+    {
+      "phase": "comparison",
+      "trial_id": "C01",
+      "stimulus": "Gom > Pog",
+      "condition": "magnitude",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "/"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C02",
+      "stimulus": "Pog > Gom",
+      "condition": "magnitude",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "c"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C03",
+      "stimulus": "Jop > Gom",
+      "condition": "magnitude",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "/"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C04",
+      "stimulus": "Gom > Jop",
+      "condition": "magnitude",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "c"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C05",
+      "stimulus": "Zok > Jop",
+      "condition": "magnitude",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "/"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C06",
+      "stimulus": "Jop > Zok",
+      "condition": "magnitude",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "c"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C07",
+      "stimulus": "Lod > Zok",
+      "condition": "magnitude",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "/"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C08",
+      "stimulus": "Zok > Lod",
+      "condition": "magnitude",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "c"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C09",
+      "stimulus": "Jop > Pog",
+      "condition": "magnitude",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "/"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C10",
+      "stimulus": "Pog > Jop",
+      "condition": "magnitude",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "c"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C11",
+      "stimulus": "Zok > Gom",
+      "condition": "magnitude",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "/"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C12",
+      "stimulus": "Gom > Zok",
+      "condition": "magnitude",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "c"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C13",
+      "stimulus": "Lod > Jop",
+      "condition": "magnitude",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "/"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C14",
+      "stimulus": "Jop > Lod",
+      "condition": "magnitude",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "c"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C15",
+      "stimulus": "Zok > Pog",
+      "condition": "magnitude",
+      "distance": 3,
+      "document_distance": 3,
+      "correct_key": "/"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C16",
+      "stimulus": "Pog > Zok",
+      "condition": "magnitude",
+      "distance": 3,
+      "document_distance": 3,
+      "correct_key": "c"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C17",
+      "stimulus": "Lod > Gom",
+      "condition": "magnitude",
+      "distance": 3,
+      "document_distance": 3,
+      "correct_key": "/"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C18",
+      "stimulus": "Gom > Lod",
+      "condition": "magnitude",
+      "distance": 3,
+      "document_distance": 3,
+      "correct_key": "c"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C19",
+      "stimulus": "Lod > Pog",
+      "condition": "magnitude",
+      "distance": 4,
+      "document_distance": 4,
+      "correct_key": "/"
+    },
+    {
+      "phase": "comparison",
+      "trial_id": "C20",
+      "stimulus": "Pog > Lod",
+      "condition": "magnitude",
+      "distance": 4,
+      "document_distance": 4,
+      "correct_key": "c"
+    }
+  ],
+  "judgments": [
+    {
+      "phase": "judgment",
+      "trial_id": "J01",
+      "stimulus": "Fim Pog Gom Miv",
+      "condition": "syntax_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "/",
+      "power_pair": "Pog Gom",
+      "digit_order": "Fim Miv",
+      "table_row": 1,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J02",
+      "stimulus": "Fim Gom Pog Miv",
+      "condition": "no_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "c",
+      "power_pair": "Pog Gom",
+      "digit_order": "Fim Miv",
+      "table_row": 1,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J04",
+      "stimulus": "Miv Pog Gom Fim",
+      "condition": "syntax_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "/",
+      "power_pair": "Pog Gom",
+      "digit_order": "Miv Fim",
+      "table_row": 2,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J05",
+      "stimulus": "Miv Gom Pog Fim",
+      "condition": "no_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "c",
+      "power_pair": "Pog Gom",
+      "digit_order": "Miv Fim",
+      "table_row": 2,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J07",
+      "stimulus": "Fim Gom Jop Miv",
+      "condition": "syntax_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "/",
+      "power_pair": "Gom Jop",
+      "digit_order": "Fim Miv",
+      "table_row": 3,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J08",
+      "stimulus": "Fim Jop Gom Miv",
+      "condition": "no_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "c",
+      "power_pair": "Gom Jop",
+      "digit_order": "Fim Miv",
+      "table_row": 3,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J10",
+      "stimulus": "Miv Gom Jop Fim",
+      "condition": "syntax_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "/",
+      "power_pair": "Gom Jop",
+      "digit_order": "Miv Fim",
+      "table_row": 4,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J11",
+      "stimulus": "Miv Jop Gom Fim",
+      "condition": "no_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "c",
+      "power_pair": "Gom Jop",
+      "digit_order": "Miv Fim",
+      "table_row": 4,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J13",
+      "stimulus": "Fim Jop Zok Miv",
+      "condition": "syntax_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "/",
+      "power_pair": "Jop Zok",
+      "digit_order": "Fim Miv",
+      "table_row": 5,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J14",
+      "stimulus": "Fim Zok Jop Miv",
+      "condition": "no_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "c",
+      "power_pair": "Jop Zok",
+      "digit_order": "Fim Miv",
+      "table_row": 5,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J16",
+      "stimulus": "Miv Jop Zok Fim",
+      "condition": "syntax_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "/",
+      "power_pair": "Jop Zok",
+      "digit_order": "Miv Fim",
+      "table_row": 6,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J17",
+      "stimulus": "Miv Zok Jop Fim",
+      "condition": "no_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "c",
+      "power_pair": "Jop Zok",
+      "digit_order": "Miv Fim",
+      "table_row": 6,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J19",
+      "stimulus": "Fim Zok Lod Miv",
+      "condition": "syntax_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "/",
+      "power_pair": "Zok Lod",
+      "digit_order": "Fim Miv",
+      "table_row": 7,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J20",
+      "stimulus": "Fim Lod Zok Miv",
+      "condition": "no_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "c",
+      "power_pair": "Zok Lod",
+      "digit_order": "Fim Miv",
+      "table_row": 7,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J22",
+      "stimulus": "Miv Zok Lod Fim",
+      "condition": "syntax_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "/",
+      "power_pair": "Zok Lod",
+      "digit_order": "Miv Fim",
+      "table_row": 8,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J23",
+      "stimulus": "Miv Lod Zok Fim",
+      "condition": "no_packing",
+      "distance": 1,
+      "document_distance": 1,
+      "correct_key": "c",
+      "power_pair": "Zok Lod",
+      "digit_order": "Miv Fim",
+      "table_row": 8,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J25",
+      "stimulus": "Fim Pog Jop Miv",
+      "condition": "syntax_packing",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "/",
+      "power_pair": "Pog Jop",
+      "digit_order": "Fim Miv",
+      "table_row": 9,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J26",
+      "stimulus": "Fim Jop Pog Miv",
+      "condition": "no_packing",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "c",
+      "power_pair": "Pog Jop",
+      "digit_order": "Fim Miv",
+      "table_row": 9,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J28",
+      "stimulus": "Miv Pog Jop Fim",
+      "condition": "syntax_packing",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "/",
+      "power_pair": "Pog Jop",
+      "digit_order": "Miv Fim",
+      "table_row": 10,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J29",
+      "stimulus": "Miv Jop Pog Fim",
+      "condition": "no_packing",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "c",
+      "power_pair": "Pog Jop",
+      "digit_order": "Miv Fim",
+      "table_row": 10,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J31",
+      "stimulus": "Fim Gom Zok Miv",
+      "condition": "syntax_packing",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "/",
+      "power_pair": "Gom Zok",
+      "digit_order": "Fim Miv",
+      "table_row": 11,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J32",
+      "stimulus": "Fim Zok Gom Miv",
+      "condition": "no_packing",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "c",
+      "power_pair": "Gom Zok",
+      "digit_order": "Fim Miv",
+      "table_row": 11,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J34",
+      "stimulus": "Miv Gom Zok Fim",
+      "condition": "syntax_packing",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "/",
+      "power_pair": "Gom Zok",
+      "digit_order": "Miv Fim",
+      "table_row": 12,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J35",
+      "stimulus": "Miv Zok Gom Fim",
+      "condition": "no_packing",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "c",
+      "power_pair": "Gom Zok",
+      "digit_order": "Miv Fim",
+      "table_row": 12,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J37",
+      "stimulus": "Fim Jop Lod Miv",
+      "condition": "syntax_packing",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "/",
+      "power_pair": "Jop Lod",
+      "digit_order": "Fim Miv",
+      "table_row": 13,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J38",
+      "stimulus": "Fim Lod Jop Miv",
+      "condition": "no_packing",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "c",
+      "power_pair": "Jop Lod",
+      "digit_order": "Fim Miv",
+      "table_row": 13,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J40",
+      "stimulus": "Miv Jop Lod Fim",
+      "condition": "syntax_packing",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "/",
+      "power_pair": "Jop Lod",
+      "digit_order": "Miv Fim",
+      "table_row": 14,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J41",
+      "stimulus": "Miv Lod Jop Fim",
+      "condition": "no_packing",
+      "distance": 2,
+      "document_distance": 2,
+      "correct_key": "c",
+      "power_pair": "Jop Lod",
+      "digit_order": "Miv Fim",
+      "table_row": 14,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J43",
+      "stimulus": "Fim Pog Zok Miv",
+      "condition": "syntax_packing",
+      "distance": 3,
+      "document_distance": 3,
+      "correct_key": "/",
+      "power_pair": "Pog Zok",
+      "digit_order": "Fim Miv",
+      "table_row": 15,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J44",
+      "stimulus": "Fim Zok Pog Miv",
+      "condition": "no_packing",
+      "distance": 3,
+      "document_distance": 3,
+      "correct_key": "c",
+      "power_pair": "Pog Zok",
+      "digit_order": "Fim Miv",
+      "table_row": 15,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J46",
+      "stimulus": "Miv Pog Zok Fim",
+      "condition": "syntax_packing",
+      "distance": 3,
+      "document_distance": 3,
+      "correct_key": "/",
+      "power_pair": "Pog Zok",
+      "digit_order": "Miv Fim",
+      "table_row": 16,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J47",
+      "stimulus": "Miv Zok Pog Fim",
+      "condition": "no_packing",
+      "distance": 3,
+      "document_distance": 3,
+      "correct_key": "c",
+      "power_pair": "Pog Zok",
+      "digit_order": "Miv Fim",
+      "table_row": 16,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J49",
+      "stimulus": "Fim Gom Lod Miv",
+      "condition": "syntax_packing",
+      "distance": 3,
+      "document_distance": 3,
+      "correct_key": "/",
+      "power_pair": "Gom Lod",
+      "digit_order": "Fim Miv",
+      "table_row": 17,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J50",
+      "stimulus": "Fim Lod Gom Miv",
+      "condition": "no_packing",
+      "distance": 3,
+      "document_distance": 3,
+      "correct_key": "c",
+      "power_pair": "Gom Lod",
+      "digit_order": "Fim Miv",
+      "table_row": 17,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J52",
+      "stimulus": "Miv Gom Lod Fim",
+      "condition": "syntax_packing",
+      "distance": 3,
+      "document_distance": 3,
+      "correct_key": "/",
+      "power_pair": "Gom Lod",
+      "digit_order": "Miv Fim",
+      "table_row": 18,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J53",
+      "stimulus": "Miv Lod Gom Fim",
+      "condition": "no_packing",
+      "distance": 3,
+      "document_distance": 3,
+      "correct_key": "c",
+      "power_pair": "Gom Lod",
+      "digit_order": "Miv Fim",
+      "table_row": 18,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J55",
+      "stimulus": "Fim Pog Lod Miv",
+      "condition": "syntax_packing",
+      "distance": 4,
+      "document_distance": 4,
+      "correct_key": "/",
+      "power_pair": "Pog Lod",
+      "digit_order": "Fim Miv",
+      "table_row": 19,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J56",
+      "stimulus": "Fim Lod Pog Miv",
+      "condition": "no_packing",
+      "distance": 4,
+      "document_distance": 4,
+      "correct_key": "c",
+      "power_pair": "Pog Lod",
+      "digit_order": "Fim Miv",
+      "table_row": 19,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J58",
+      "stimulus": "Miv Pog Lod Fim",
+      "condition": "syntax_packing",
+      "distance": 4,
+      "document_distance": 4,
+      "correct_key": "/",
+      "power_pair": "Pog Lod",
+      "digit_order": "Miv Fim",
+      "table_row": 20,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    },
+    {
+      "phase": "judgment",
+      "trial_id": "J59",
+      "stimulus": "Miv Lod Pog Fim",
+      "condition": "no_packing",
+      "distance": 4,
+      "document_distance": 4,
+      "correct_key": "c",
+      "power_pair": "Pog Lod",
+      "digit_order": "Miv Fim",
+      "table_row": 20,
+      "stimulus_set": "five_powers_ten_pairs_jop_v3"
+    }
+  ],
+  "judgment_trial_count": 80,
+  "english_instruction_pages": [],
+  "english_trial_count": 0,
+  "english_judgments": [],
+  "config": {
+    "fixation_seconds": 0.5,
+    "intertrial_seconds": 0.25,
+    "fullscreen": true,
+    "show_bonus_statement": false,
+    "description": "60 magnitude comparisons and 80 Numeron judgments in two conditions. No accuracy bonus.",
+    "learning_pass_rule": "fixed_three_blocks",
+    "learning_block_size": 20,
+    "learning_min_accuracy": null,
+    "feedback_advance": "self_paced_any_key",
+    "correct_feedback_seconds": 0,
+    "incorrect_feedback_seconds": 0,
+    "learning_blocks": 3,
+    "judgment_blocks": 2,
+    "english_enabled": false,
+    "bonus_enabled": false,
+    "judgment_trials_per_block": 40,
+    "judgment_conditions": [
+      "syntax_packing",
+      "no_packing"
+    ]
+  },
+  "demographics": {
+    "questionnaire_version": "ten_questions_v5_strategy_first",
+    "intro": "Thank you for participating in this experiment. We have a few final questions about your background.",
+    "questions": [
+      {
+        "id": "strategy",
+        "type": "longtext",
+        "prompt": "Please describe the strategies you used to decide whether the number expressions were real number words in the Numerons’ language.",
+        "required": true
+      },
+      {
+        "id": "age",
+        "type": "integer",
+        "prompt": "What is your age in years?",
+        "required": true
+      },
+      {
+        "id": "gender",
+        "type": "choice",
+        "prompt": "How do you describe your gender?",
+        "options": [
+          [
+            1,
+            "Male"
+          ],
+          [
+            2,
+            "Female"
+          ],
+          [
+            3,
+            "Transgender"
+          ],
+          [
+            4,
+            "Non-binary"
+          ],
+          [
+            5,
+            "I don’t want to answer"
+          ]
+        ],
+        "required": true
+      },
+      {
+        "id": "language",
+        "type": "choice",
+        "prompt": "What is your native language?",
+        "options": [
+          [
+            1,
+            "English"
+          ],
+          [
+            2,
+            "Other (please specify)"
+          ]
+        ],
+        "other_code": 2,
+        "required": true
+      },
+      {
+        "id": "second_language",
+        "type": "choice",
+        "prompt": "Do you have a second language?",
+        "options": [
+          [
+            1,
+            "No"
+          ],
+          [
+            2,
+            "Yes (please specify)"
+          ]
+        ],
+        "other_code": 2,
+        "required": true
+      },
+      {
+        "id": "other_language",
+        "type": "text",
+        "prompt": "Besides the languages you have already listed, in which other languages do you know number words? If none, enter “None”.",
+        "required": true
+      },
+      {
+        "id": "major",
+        "type": "longtext",
+        "prompt": "What is your current, past, or intended college major? If you have no university education, please leave this blank.",
+        "required": false
+      },
+      {
+        "id": "math",
+        "type": "dropdown",
+        "prompt": "How many math courses have you taken in college?",
+        "options": [
+          [
+            1,
+            "0"
+          ],
+          [
+            2,
+            "1"
+          ],
+          [
+            3,
+            "2"
+          ],
+          [
+            4,
+            "3"
+          ],
+          [
+            5,
+            "4"
+          ],
+          [
+            6,
+            "5"
+          ],
+          [
+            7,
+            "6"
+          ],
+          [
+            8,
+            "7"
+          ],
+          [
+            9,
+            "8"
+          ],
+          [
+            10,
+            "9"
+          ],
+          [
+            11,
+            "10"
+          ],
+          [
+            12,
+            "11"
+          ],
+          [
+            13,
+            "12"
+          ],
+          [
+            14,
+            "13"
+          ],
+          [
+            15,
+            "14"
+          ],
+          [
+            16,
+            "15"
+          ],
+          [
+            17,
+            "16"
+          ],
+          [
+            18,
+            "17"
+          ],
+          [
+            19,
+            "18"
+          ],
+          [
+            20,
+            "19"
+          ],
+          [
+            21,
+            "20"
+          ],
+          [
+            22,
+            "More than 20"
+          ]
+        ],
+        "required": true
+      },
+      {
+        "id": "aid_use",
+        "type": "choice",
+        "prompt": "During the experiment, did you use notes, screenshots, or any other aids to help remember the Numerons’ words or their ordering?",
+        "options": [
+          [
+            1,
+            "No"
+          ],
+          [
+            2,
+            "Yes"
+          ],
+          [
+            3,
+            "Prefer not to answer"
+          ]
+        ],
+        "other_code": 2,
+        "other_required_message": "Please describe what you used.",
+        "required": true
+      },
+      {
+        "id": "comments",
+        "type": "longtext",
+        "prompt": "Please share any comments you have about the experiment. If you have no comments, enter “None”.",
+        "required": true
+      }
+    ]
+  },
+  "content_sha256": "6c9f27e4d0ab402f9c3b2315bf01d0c3d5ced715d08b61543e579a9be428df3d"
+}
