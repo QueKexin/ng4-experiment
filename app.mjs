@@ -1,4 +1,4 @@
-import {Learning,judgmentSchedule,seededRandom,shuffle,sameSelection,cleanRows,passingRows,payload,csv,validateContent} from './core.mjs?v=ng4_web_v30';
+import {Learning,judgmentSchedule,seededRandom,shuffle,sameSelection,cleanRows,passingRows,payload,csv,validateContent} from './core.mjs?v=ng4_web_v31';
 
 const $=selector=>document.querySelector(selector);
 const content=$('#content'),footer=$('#footer'),notes=$('#notes'),root=$('#experiment');
@@ -16,7 +16,7 @@ function rich(s){return esc(s).replace(/\b(Pog|Gom|Jop|Zok|Lod|Powers?|powers?)\
   .replace(/\b(Fim|Miv|Digits?|digits?)\b/gi,'<strong class="digit">$1</strong>').replace(/\bRight Key\b/g,'<strong>Right Key</strong>').replace(/(C for No|\/ for Yes)/g,'<strong>$1</strong>');}
 const prose=(s,styled=true)=>String(s).split(/\n\s*\n/).map(p=>'<p>'+(styled?rich(p):esc(p)).replaceAll('\n','<br>')+'</p>').join('');
 const keyLegend=(magnitude=false)=>'<div class="response-keys"><span><kbd>C</kbd> '+'No'+'</span><span><kbd>/</kbd> '+'Yes'+'</span></div>';
-const magnitudeInstructionKeys=()=>'<span class="response-keys instruction-key-icons"><span><kbd>C</kbd> No</span><span><kbd>/</kbd> Yes</span></span>';
+const magnitudeInstructionKeys=()=>'<div class="response-keys instruction-key-icons"><span>Press <kbd>C</kbd> for <strong>No</strong>.</span><span>Press <kbd>/</kbd> for <strong>Yes</strong>.</span></div>';
 const feedbackSlot=()=>'<div class="feedback-slot" aria-live="polite"></div>';
 const nextLabel='(Right Key for Continue)',backLabel='(Left Key for Back)';
 
@@ -44,8 +44,8 @@ function navigate({back=false,label=nextLabel}={}){
   return '<div class="navigation">'+(back?'<button class="back" type="button">'+backLabel+'</button>':'')+
     '<button class="next" type="button">'+label+'</button></div>';
 }
-function page(html,{note='',back=false,keys=''}={}){
-  draw(html,{note,keys,footerHTML:navigate({back})});
+function page(html,{note='',back=false,keys='',afterNote=''}={}){
+  draw(html,{note,keys,footerHTML:(afterNote?'<div class="after-notes">'+prose(afterNote)+'</div>':'')+navigate({back})});
   return new Promise(resolve=>{
     const done=value=>{activeKeys=null;resolve(value);};
     $('.next').onclick=()=>done('right');
@@ -58,10 +58,12 @@ async function pages(items){
   while(index<items.length){const item=items[index];
     const body=item.body.replace('Press / for Yes or C for No.','').trim();
     let instructionHTML=prose(body,item.semantic_colors!==false).replace(rich('Press C for No or / for Yes.'),rich('Press C for No or / for Yes.')+magnitudeInstructionKeys());
+    instructionHTML=instructionHTML.replace(prose('Press C for No.')+prose('Press / for Yes.'),magnitudeInstructionKeys());
+    instructionHTML=instructionHTML.replace('<p>'+rich('Lod > Zok')+'</p>','<p class="instruction-example">'+rich('Lod > Zok')+'</p>');
     for(const sentence of item.emphasize??[])instructionHTML=instructionHTML.replace(rich(sentence),'<strong>'+rich(sentence)+'</strong>');
     if(item.celebration)instructionHTML='<div class="celebration"><span class="celebration-icon" aria-hidden="true">👍</span><p>Good job!</p></div>';
     const direction=await page(instructionHTML,{note:item.notes??'',back:index>0,
-      keys:item.body.includes('Press / for Yes or C for No.')?keyLegend():''});
+      keys:item.body.includes('Press / for Yes or C for No.')?keyLegend():'',afterNote:item.after_notes??''});
     index=direction==='left'?Math.max(0,index-1):index+1;
   }
 }

@@ -65,3 +65,6 @@ textarea.field{min-height:160px;resize:vertical}.form-actions{display:flex;gap:1
 @media print{#experiment{height:auto;min-height:0}#experiment #page{overflow:visible;flex:0 0 auto}#content-stack{display:block}}
 
 .feedback-notes{font-size:17px;line-height:1.28;white-space:normal}.response-trial .feedback-slot{min-height:154px}
+
+.instruction-example{font-size:clamp(30px,3.4vw,44px);font-weight:700}.after-notes{text-align:center;line-height:1.5;font-size:22px}
+.instruction-key-icons>span{white-space:nowrap;font-size:22px}

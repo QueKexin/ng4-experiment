@@ -14,7 +14,7 @@
     "accept_code": 4,
     "text_sha256": "3b03930147ab1ba912620d549880f4d5729c72f830eb26495164b39f8c3d1f82"
   },
-  "version": "ng4_web_v30",
+  "version": "ng4_web_v31",
   "powers": [
     "Pog",
     "Gom",
@@ -22,14 +22,14 @@
     "Zok",
     "Lod"
   ],
-  "power_order": "Powers: Pog, Gom, Jop, Zok, Lod (ranked from small to large)",
+  "power_order": "Powers: Pog, Gom, Jop, Zok, Lod (from smallest to largest)",
   "instruction_pages": [
     {
-      "body": "In this experiment, we’d like you to pretend that you are an anthropologist studying alien languages. This time, you have been assigned to study a population called the Numerons. Your job is to figure out some aspects of the Numerons’ number language.\n\nBelow are some things you’ve already discovered about their number language. Please study them carefully.",
+      "body": "In this experiment, we’d like you to imagine that you are an anthropologist studying alien languages. You have been assigned to study a population called the Numerons. Your job is to figure out how their number language works.\n\nOver the next few pages, you will learn what researchers have already discovered about the Numerons’ number language. Please study this information carefully.",
       "notes": ""
     },
     {
-      "body": "1. There are two kinds of one-word number words in Numerons’ number language: Digits and Powers.",
+      "body": "There are two kinds of basic number words in the Numerons’ language: Digits and Powers.",
       "notes": ""
     },
     {
@@ -37,8 +37,8 @@
       "notes": "Digits: Fim, Miv (relative order unknown)"
     },
     {
-      "body": "Powers are words for some special large numbers. They are mainly nounlike number words. They are like thousand, billion, and other similar kinds of number words in English. Remember, the base of the Numerons’ number language is unknown and may not conform to your own number base.\n\nSo far, we have discovered five powers: “Pog,” “Gom,” “Jop,” “Zok,” and “Lod.” Lod is greater than Zok, Zok is greater than Jop, Jop is greater than Gom, and Gom is greater than Pog. These are just five of possibly many more powers.",
-      "notes": "Powers: Pog, Gom, Jop, Zok, Lod (ranked from small to large)"
+      "body": "Powers are words for certain large numbers, similar to “hundred,” “thousand,” and “million” in English.\n\nSo far, we have discovered five Powers, Pog, Gom, Jop, Zok, and Lod. Although we do not know their exact numerical values, we know how they compare in size.\n\nPog is smaller than Gom, Gom is smaller than Jop, Jop is smaller than Zok, and Zok is smaller than Lod.\n\nThere may be many other Powers that we have yet to discover.",
+      "notes": "Powers: Pog, Gom, Jop, Zok, Lod (from smallest to largest)"
     },
     {
       "body": "2. Number words in the Numeron language refer to positive whole numbers.",
@@ -55,12 +55,12 @@
   ],
   "comprehension_intro": "Below are some questions to check your understanding of the Numerons’ language.\n\nUse the number keys to select your answer or answers, then press Right Key to submit.",
   "comprehension_category_notes": "Digits: Fim, Miv\nPowers: Pog, Gom, Jop, Zok, Lod",
-  "magnitude_hint": "Notes:\nPowers: Pog, Gom, Jop, Zok, Lod (ranked from small to large)",
-  "numeron_judgment_hint": "Notes:\nDigits: Fim, Miv (relative order unknown)\nPowers: Pog, Gom, Jop, Zok, Lod (ranked from small to large)",
-  "english_judgment_hint": "Hint:\nDigits: six, seven (ranked from small to large)\nPowers: ten, hundred, thousand, million, billion, trillion, quadrillion (ranked from small to large)",
+  "magnitude_hint": "Notes:\nPowers: Pog, Gom, Jop, Zok, Lod (from smallest to largest)",
+  "numeron_judgment_hint": "Notes:\nDigits: Fim, Miv (relative order unknown)\nPowers: Pog, Gom, Jop, Zok, Lod (from smallest to largest)",
+  "english_judgment_hint": "Hint:\nDigits: six, seven (from smallest to largest)\nPowers: ten, hundred, thousand, million, billion, trillion, quadrillion (from smallest to largest)",
   "comprehension": [
     {
-      "prompt": "Which ones are like “one,” “two,” and “three” … in English?",
+      "prompt": "Which kind of number word is similar to “one,” “two,” and “three” in English?",
       "options": [
         "Digits",
         "Powers"
@@ -70,7 +70,7 @@
       ]
     },
     {
-      "prompt": "Which ones are like “-ty,” “hundred,” and “thousand” … in English?",
+      "prompt": "Which kind of number word is similar to “hundred,” “thousand,” and “million” in English?",
       "options": [
         "Digits",
         "Powers"
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "prompt": "Please select all words that are Digits:",
+      "prompt": "Select all the words that are Digits.",
       "options": [
         "Fim",
         "Pog",
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "prompt": "Please select all words that are Powers:",
+      "prompt": "Select all the words that are Powers.",
       "options": [
         "Fim",
         "Pog",
@@ -115,15 +115,16 @@
       ]
     }
   ],
-  "magnitude_instructions": "As a professional anthropologist, you must demonstrate a good understanding of what is already known about the Numerons’ number language. Starting on the next page, you will see one pair of power words at a time, such as “Lod > Zok.” Decide whether the first word is greater than the second. Press C for No or / for Yes. Please make each judgment as quickly and accurately as you can.\n\nWe are interested in how people learn the Numerons’ number language over the course of the experiment. Please rely on your memory rather than taking notes, taking screenshots, or using other aids. It is fine to make mistakes—your responses help us understand the learning process.\n\nUse the notes to study the relative magnitudes of the Numerons’ words—for example, Lod is greater than Zok. When you are confident that you have memorized the relative magnitudes of the Powers, press Right Key to continue.",
+  "magnitude_instructions": "As a professional anthropologist, you must demonstrate a good understanding of what is already known about the Numerons’ number language.\n\nStarting on the next page, you will see one pair of power words at a time, such as:\n\nLod > Zok\n\nYour task is to decide whether the first word represents a larger number than the second.\n\nPress C for No.\n\nPress / for Yes.\n\nPlease respond as quickly and accurately as possible.\n\nWe are interested in how people learn the Numerons’ number language over the course of the experiment. Please rely on your own memory throughout the experiment. Do not take notes, take screenshots, or use any other external aids.\n\nIt's okay to make mistakes! Your responses will help us understand the learning process.\n\n---\n\nBefore you begin, take some time to memorize the relative magnitudes of the five Powers.",
   "magnitude_instruction_pages": [
     {
-      "body": "As a professional anthropologist, you must demonstrate a good understanding of what is already known about the Numerons’ number language. Starting on the next page, you will see one pair of power words at a time, such as “Lod > Zok.” Decide whether the first word is greater than the second. Press C for No or / for Yes. Please make each judgment as quickly and accurately as you can.\n\nWe are interested in how people learn the Numerons’ number language over the course of the experiment. Please rely on your memory rather than taking notes, taking screenshots, or using other aids. It is fine to make mistakes—your responses help us understand the learning process.",
+      "body": "As a professional anthropologist, you must demonstrate a good understanding of what is already known about the Numerons’ number language.\n\nStarting on the next page, you will see one pair of power words at a time, such as:\n\nLod > Zok\n\nYour task is to decide whether the first word represents a larger number than the second.\n\nPress C for No.\n\nPress / for Yes.\n\nPlease respond as quickly and accurately as possible.\n\nWe are interested in how people learn the Numerons’ number language over the course of the experiment. Please rely on your own memory throughout the experiment. Do not take notes, take screenshots, or use any other external aids.\n\nIt's okay to make mistakes! Your responses will help us understand the learning process.",
       "notes": ""
     },
     {
-      "body": "Use the notes to study the relative magnitudes of the Numerons’ words—for example, Lod is greater than Zok. When you are confident that you have memorized the relative magnitudes of the Powers, press Right Key to continue.",
-      "notes": "Powers: Pog, Gom, Jop, Zok, Lod (ranked from small to large)"
+      "body": "Before you begin, take some time to memorize the relative magnitudes of the five Powers.",
+      "notes": "Powers: Pog, Gom, Jop, Zok, Lod (from smallest to largest)",
+      "after_notes": "When you are ready, press the right arrow key to begin."
     }
   ],
   "task_pages": [
@@ -1123,9 +1124,15 @@
     "bonus_enabled": false
   },
   "demographics": {
-    "questionnaire_version": "ten_questions_v4_aid_use",
+    "questionnaire_version": "ten_questions_v5_strategy_first",
     "intro": "Thank you for participating in this experiment. We have a few final questions about your background.",
     "questions": [
+      {
+        "id": "strategy",
+        "type": "longtext",
+        "prompt": "Please describe the strategies you used to decide whether the number expressions were real number words in the Numerons’ language.",
+        "required": true
+      },
       {
         "id": "age",
         "type": "integer",
@@ -1297,7 +1304,7 @@
           ],
           [
             22,
-            "Beyond 20"
+            "More than 20"
           ]
         ],
         "required": true
@@ -1325,12 +1332,6 @@
         "required": true
       },
       {
-        "id": "strategy",
-        "type": "longtext",
-        "prompt": "Please describe the strategies you used to decide whether the number expressions were real number words in the Numerons’ language.",
-        "required": true
-      },
-      {
         "id": "comments",
         "type": "longtext",
         "prompt": "Please share any comments you have about the experiment. If you have no comments, enter “None”.",
@@ -1338,5 +1339,5 @@
       }
     ]
   },
-  "content_sha256": "d4f8d09dfd7bb9f7b32f2075776700085c5a85cae52fed725867931000e69159"
+  "content_sha256": "f8a60031f7a7dab1b56f0b299f894aa14294a05cd2c26e3883977d7bc304d2a7"
 }
