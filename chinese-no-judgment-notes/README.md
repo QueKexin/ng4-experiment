@@ -1,0 +1,1 @@
+Chinese v35 pilot: four magnitude blocks and four Numeron judgment blocks. Numeron feedback shows Correct/Incorrect without Notes; magnitude feedback Notes retained. Strictly above 90% judgment accuracy earns USD 1. Separate from v34.
