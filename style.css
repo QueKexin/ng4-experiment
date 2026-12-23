@@ -68,7 +68,3 @@ textarea.field{min-height:160px;resize:vertical}.form-actions{display:flex;gap:1
 
 .instruction-example{font-size:clamp(30px,3.4vw,44px);font-weight:700}.after-notes{text-align:center;line-height:1.5;font-size:22px}
 .instruction-key-icons>span{white-space:nowrap;font-size:22px}
-
-/* Chinese typography; preserve stimulus size and response layout. */
-:root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
-#content{line-height:1.65} .notes-label{letter-spacing:0;text-transform:none}
